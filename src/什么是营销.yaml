@@ -1,0 +1,13 @@
+$schema: Slideshow
+# 6.1.1 什么是营销
+
+幻灯片:
+  标题: 营销的基本理论
+  脚标: true  # 可以显示脚标  #可省略
+  背景颜色: 白 # 默认为灰色背景可以将其设置为白色背景  #可省略
+  
+  内容:
+   
+    - 图片: https://static.cleword.cn/uploads/c4dd772d/TTt-Kd7U1o_dYFEw6oKC4.webp.jpg
+
+    - 跳转: 02_课程导入 
